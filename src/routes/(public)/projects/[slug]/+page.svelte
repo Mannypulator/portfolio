@@ -7,7 +7,7 @@
 
     const formattedDate = $derived(new Date(project.created_at).toLocaleDateString('en-US', {
         year: 'numeric', month: 'long', day: 'numeric'
-    });
+    }));
 </script>
 
 <svelte:head>
